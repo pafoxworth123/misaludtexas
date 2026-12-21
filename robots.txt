@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://misaludtexas.com/sitemap.xml
+Sitemap: https://www.misaludtexas.com/sitemap.xml
